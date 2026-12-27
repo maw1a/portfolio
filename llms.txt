@@ -1,0 +1,25 @@
+# Ahmed Mawia (maw1a)
+
+> AI and full-stack software engineer in Navi Mumbai, India. Builds AI agents, chat and voice products, from the first idea to launch. Lead / Senior Software Engineer at Rivi AI since January 2026, leading 4 to 5 engineers. Open to being hired and to calls with founders.
+
+Contact: ahmedmawia.dev@gmail.com
+Book a 30 minute call: https://calendar.google.com/calendar/appointments/schedules/AcZssZ0Fi7PEQZPfK4N-TYior8D7bWUsqbrsN1MN9PXZyQ35t0LpebIKDsXsqLVpu2Wi4WnVBHRga_KW
+
+## Pages
+
+- [Home](https://maw1a.com/): what he does, where he has worked, how to book a call or hire him
+- [Projects](https://maw1a.com/work.html): what he built at each company, his toolkit, education and hackathon wins
+- [Resume](https://maw1a.com/resume.html): his resume, also as a [PDF](https://maw1a.com/Ahmed_Mawia_resume.pdf)
+
+## Work
+
+- Rivi AI, January 2026 to now: travel booking in WhatsApp, AI chat and voice, and Rivi inside ChatGPT and Claude
+- Shiba Inu, January 2025 to January 2026: rollup bridges, the $TREAT testnet faucet, an encrypted data registry
+- MetaCRM, January to December 2024: wallet broadcasts over XMTP and Push Protocol, and the support assistant AI-Paca
+- Periskope, August 2023 to January 2024: one inbox for WhatsApp groups, with an AI assistant that acts
+- Hashlabs, January 2023 to January 2024: Hashmail, where he cut email drop-offs by 36%
+
+## Profiles
+
+- [GitHub](https://github.com/maw1a)
+- [LinkedIn](https://www.linkedin.com/in/maw1a)
